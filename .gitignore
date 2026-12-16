@@ -1,0 +1,13 @@
+node_modules
+dist
+.env
+.env.local
+.DS_Store
+_studio-brief.json
+line-ops/.profile/
+line-ops/shots/
+line-ops/state.json
+**/library/
+**/temp/
+**/build/
+**/profiles/

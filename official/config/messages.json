@@ -1,0 +1,123 @@
+{
+  "cards": {
+    "altText": "ペットのお仕事相談室",
+    "items": [
+      {
+        "title": "開業相談",
+        "data": "open",
+        "label": "相談する",
+        "description": "お店を開くまでの準備"
+      },
+      {
+        "title": "経営相談",
+        "data": "shop",
+        "label": "相談する",
+        "description": "お客さまを増やす工夫"
+      },
+      {
+        "title": "人材育成",
+        "data": "team",
+        "label": "相談する",
+        "description": "スタッフの教え方"
+      },
+      {
+        "title": "セミナー",
+        "data": "seminar",
+        "label": "相談する",
+        "description": "感想や質問を送る"
+      },
+      {
+        "title": "営業時間",
+        "data": "hours",
+        "label": "時間を見る",
+        "description": "営業時間と定休日"
+      },
+      {
+        "title": "問い合わせ",
+        "data": "contact",
+        "label": "相談する",
+        "description": "そのほかのご質問"
+      }
+    ]
+  },
+  "imagemap": {
+    "altText": "相談したいことを選んでください",
+    "path": "/map/v1",
+    "width": 1040,
+    "height": 702,
+    "actions": [
+      {
+        "type": "message",
+        "text": "開業相談",
+        "area": {
+          "x": 0,
+          "y": 0,
+          "width": 347,
+          "height": 351
+        }
+      },
+      {
+        "type": "message",
+        "text": "経営相談",
+        "area": {
+          "x": 347,
+          "y": 0,
+          "width": 346,
+          "height": 351
+        }
+      },
+      {
+        "type": "message",
+        "text": "人材育成",
+        "area": {
+          "x": 693,
+          "y": 0,
+          "width": 347,
+          "height": 351
+        }
+      },
+      {
+        "type": "message",
+        "text": "セミナー",
+        "area": {
+          "x": 0,
+          "y": 351,
+          "width": 347,
+          "height": 351
+        }
+      },
+      {
+        "type": "message",
+        "text": "営業時間",
+        "area": {
+          "x": 347,
+          "y": 351,
+          "width": 346,
+          "height": 351
+        }
+      },
+      {
+        "type": "message",
+        "text": "問い合わせ",
+        "area": {
+          "x": 693,
+          "y": 351,
+          "width": 347,
+          "height": 351
+        }
+      }
+    ]
+  },
+  "postbacks": {
+    "open": "どんなお店を開きたいですか？",
+    "shop": "今、お店で困っていることを教えてください。",
+    "team": "教え方で迷う場面を教えてください。",
+    "seminar": "セミナーの感想や質問をお送りください。",
+    "hours": "営業時間　{hours}\n定休日　{closed}",
+    "contact": "聞きたいことをそのままお送りください。"
+  },
+  "templates": {
+    "相談カード": "cards",
+    "相談一覧": "imagemap"
+  }
+}

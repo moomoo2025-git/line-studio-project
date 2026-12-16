@@ -1,0 +1,13 @@
+{
+  "welcomeMessage": {
+    "text": "{Nickname}さん\nはじめまして！{AccountName}です。\n友だち追加ありがとうございます(moon wink)\n\nこのアカウントでは、最新情報を定期的に配信していきます(loveletter)\nどうぞお楽しみに(gift)(2 stars)"
+  },
+  "instantResponses": [
+    {
+      "title": "Default",
+      "keywords": [],
+      "text": "メッセージありがとうございます！阿部睦です🐾\n\nこのアカウントでは自動配信をしていますが、\n返信も読んでいます。\n\nセミナーの感想、ご質問、ペット事業のお悩みなど、\n気軽に送ってください。\n\nできる限りお返事します！",
+      "enabled": true
+    }
+  ]
+}
